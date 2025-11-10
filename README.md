@@ -100,3 +100,4 @@ Correo: [casallasbecerrajohann@gmail.com](mailto:casallasbecerrajohann@gmail.com
 
 Este proyecto se comparte con fines **educativos y académicos** exclusivamente.  
 Cualquier uso, modificación o redistribución fuera del ámbito formativo deberá reconocer la autoría de **Johann Casallas** y a la **Corporación Unificada Nacional de Educación Superior (CUN)** como institución académica de referencia.
+Simulación académica de una vivienda inteligente (IoT) desarrollada en Cisco Packet Tracer para el ACA del programa de Ingeniería de Sistemas – CUN.
